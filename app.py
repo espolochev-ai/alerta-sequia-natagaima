@@ -9,7 +9,7 @@ st.title("ALERTA TEMPRANA DE SEQUÍA")
 st.markdown("**Plátano y Limón Tahití – Natagaima y Ataco**")
 st.markdown("**Mapa actualizado: 23 de noviembre 2025**")
 
-ruta = "/content/drive/MyDrive/AlertaSequiaNatagaima2025.tif"   
+ruta = "AlertaSequiaNatagaima2025.tif"   
 
 if os.path.exists(ruta):
     st.image(ruta, use_column_width=True)
